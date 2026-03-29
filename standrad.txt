@@ -1,0 +1,16 @@
+I.Process:
+
+Vertex  -> VertexTransform   -> Lighting  -> Projection  -> Arrayization
+vertex.h   vertex_transform.h   lighting.h   projection.h   arrayization.h
+           vertex_transform.c   lighting.c   projection.c   arrayization.c
+                                             twdvertex.h
+II.Name standard
+
+1.function
+	funcFunc();
+2.variable
+	int veriableVariable;
+3.struct
+	struct StructStruct{};
+4.#
+	#define DEFINE_DEFINE
